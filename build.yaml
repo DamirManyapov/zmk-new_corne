@@ -1,11 +1,7 @@
 ---
+# Отладка: только правая половинка с журналом по USB (zmk-usb-logging)
 include:
   - board: nice_nano//zmk
     shield: eyelash_corne_right nice_view
-  - board: nice_nano//zmk
-    shield: eyelash_corne_left nice_view
-    snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
-    artifact-name: eyelash_corne_studio_left
-  - board: nice_nano//zmk
-    shield: settings_reset
+    snippet: zmk-usb-logging
+    artifact-name: eyelash_corne_right_debug_usb_logging
